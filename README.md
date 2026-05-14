@@ -46,6 +46,7 @@ AI & IoT
 ```bash
 hackathon/
 │
+├── node_modules/
 ├── public/
 ├── src/
 │   ├── assets/
